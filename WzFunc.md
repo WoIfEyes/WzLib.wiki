@@ -13,6 +13,10 @@ returns `boolean`
 returns `Instance`
 > This function looks for the WzUIFolder in ReplicatedStorage for custom edits. If it can't be located in ReplicatedStorage, then it defaults to WzLib.
 
-### WzUI(plr:player)
+### WzUI(plr:Player)
 returns `ScreenGui`
 > This function looks for a ScreenGui named "WzUI" where all the library objects are housed. If no results, it creates a new ScreenGui instance.
+
+### Getplr(plr:Player, FuncName:string)
+returns `Player`
+> Used to prevent errors incase developers forget to include players in local functions. `FuncName` is used to identify which function errored.
