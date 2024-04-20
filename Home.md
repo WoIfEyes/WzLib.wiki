@@ -1,2 +1,2 @@
-Welcome to the WzLib wiki!
-this si a test.
+Welcome to the WzLib wiki! this is a test.
+test.
