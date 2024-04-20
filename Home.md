@@ -1,1 +1,1 @@
-test
+[[rel|https://github.com/WoIfEyes/WzLib/wiki/tst]]
