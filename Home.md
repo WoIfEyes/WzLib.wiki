@@ -1,2 +1,3 @@
-[[rel|https://github.com/WoIfEyes/WzLib/wiki/tst]]
-[hi](https://github.com/WoIfEyes/WzLib/wiki/tst)
+Documentation for WzLib!
+
+This will provide you the information you need to know what function does what!
