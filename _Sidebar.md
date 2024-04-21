@@ -1,5 +1,5 @@
 ### Getting started
-* [Install](https://github.com/WoIfEyes/WzLib/wiki)
+* [Install](https://github.com/WoIfEyes/WzLib/wiki/Installing-WzLib)
 ***
 ### Documentation
 * [MathFunc](https://github.com/WoIfEyes/WzLib/wiki/MathFunc)
