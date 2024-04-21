@@ -6,168 +6,56 @@
 
 
 
-### ____(___:[]())
-returns []()
+### PromptGamePass(plr:[Player](), GamePassID:[number]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### PromptProduct(plr:[Player](), ProductID:[number]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### PromptAsset(plr:[Player](), AssetID:[number]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### PromptBundle(plr:[Player](), BundleID:[number]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### PromptPremium(plr:[Player]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### HasGamePass(plr:[Player](), GamePassID:[number]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
+### GetProductInfo(AssetID:[number]())
+returns [{ }]()
 
 >
 
