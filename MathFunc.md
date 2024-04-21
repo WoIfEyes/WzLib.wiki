@@ -6,16 +6,16 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 # Functions
 * [Flip(SuccessChance)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#flipsuccesschance)
-* [TableMin(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#tablemin)
-* [TableMax(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#tablemax)
-* [Average(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#average)
-* [ToPercent(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#topercent)
-* [SecToMinute(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#sectominute)
-* [OppNum(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#oppnum)
-* [SplitDescendantsToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#splitdescendantstogroups)
-* [SplitChildrenToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#splitchildrentogroups)
-* [GetTableNum(Table)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#gettablenum)
-* [CheckIfOdd(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#checkifodd)
+* [TableMin(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#tableminNumbers)
+* [TableMax(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#tablemaxNumbers)
+* [Average(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#averageNumbers)
+* [ToPercent(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#topercentNum)
+* [SecToMinute(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#sectominuteNum)
+* [OppNum(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#oppnumNum)
+* [SplitDescendantsToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#splitdescendantstogroupsParentDividedBy)
+* [SplitChildrenToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#splitchildrentogroupsParentDividedBy)
+* [GetTableNum(Table)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#gettablenumTable)
+* [CheckIfOdd(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#checkifoddNum)
 
 
 ### `Flip(SuccessChance)`
