@@ -2,107 +2,128 @@
 This library provides math functions that Roblox itself doesn't provide or simplifies large chuncks of code that involve numbers or division.
 
 # Functions
+* [Flip(SuccessChance)]()
+* [TableMin(Numbers)]()
+* [TableMax(Numbers)]()
+* [Average(Numbers)]()
+* [ToPercent(Num)]()
+* [SecToMinute(Num)]()
+* [OppNum(Num)]()
+* [SplitDescendantsToGroups(Parent, DividedBy)]()
+* [SplitChildrenToGroups(Parent, DividedBy)]()
+* [GetTableNum(Table)]()
+* [CheckIfOdd(Num)]()
 
 
+### `Flip(SuccessChance)`
+`Parameters:`
+* SuccessChance: [number](https://create.roblox.com/docs/luau/numbers)
 
+`returns:`
+* [boolean](https://create.roblox.com/docs/luau/booleans)
 
-### Flip(SuccessChance:[number](https://create.roblox.com/docs/luau/numbers))
-returns [boolean](https://create.roblox.com/docs/luau/booleans)
 
-> **_SuccessChance_** represents the winnable _**%**_ of returning _**true**_.
-The minimum value you can input is _**0**_ and maximum value is _**1**_.
-if no argument is passed, a value of _**.5**_ is set.
 
 
 
+### `TableMin(Numbers)`
+`Parameters:`
+* Numbers: [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 
-### TableMin(Numbers:[{ }](https://create.roblox.com/docs/luau/tables#arrays))
-returns [number](https://create.roblox.com/docs/luau/numbers)
+`returns:`
+* [number](https://create.roblox.com/docs/luau/numbers)
 
-> Takes a table full of numbers and it will pick the smallest possible number from it.
-Will ignore any value that isn't a number. 
 
 
 
+### `TableMax(Numbers)`
+`Parameters:`
+* Numbers: [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 
-### TableMax(Numbers:[{ }](https://create.roblox.com/docs/luau/tables#arrays))
-returns [number](https://create.roblox.com/docs/luau/numbers)
+`returns:`
+* [number](https://create.roblox.com/docs/luau/numbers)
 
-> Takes a table full of numbers and it will pick the largest possible number from it.
-Will ignore any value that isn't a number. 
 
 
 
+### `Average(Numbers)`
+`Parameters:`
+* Numbers: [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 
-### Average(Numbers:[{ }](https://create.roblox.com/docs/luau/tables#arrays))
-returns [number](https://create.roblox.com/docs/luau/numbers)
+`returns:`
+* [number](https://create.roblox.com/docs/luau/numbers)
 
-> Takes a table full of numbers and calculates the average between all of the numbers provided.
 
 
 
+### `ToPercent(Num)`
+`Parameters:`
+* Num: [number](https://create.roblox.com/docs/luau/numbers)
 
-### ToPercent(Num:[number](https://create.roblox.com/docs/luau/numbers))
-returns [string](https://create.roblox.com/docs/luau/strings)
+`returns:`
+* [string](https://create.roblox.com/docs/luau/strings)
 
-> Simply just turns a number into a percentage. Don't want to use the function? just use this math: `(Num * 100).."%"`
 
+### `SecToMinute(Num)`
+`Parameters:`
+* Num: [number](https://create.roblox.com/docs/luau/numbers)
 
+`returns:`
+* [number](https://create.roblox.com/docs/luau/numbers)
 
 
-### SecToMinute(Num:[number](https://create.roblox.com/docs/luau/numbers))
-returns [number](https://create.roblox.com/docs/luau/numbers)
 
->
+### `OppNum(Num)`
+`Parameters:`
+* Num: [number]()
 
+`returns:`
+* [number]()
 
 
 
-### OppNum(Num:[number]())
-returns [number]()
+### `SplitDescendantsToGroups(Parent, DividedBy)`
+`Parameters:`
+* Parent: [Instance]()
+* DividedBy: [number]()
 
->
+`returns:`
+* [{ }]()
 
 
+### `SplitChildrenToGroups(Parent, DividedBy)`
+`Parameters:`
+* Parent: [Instance]()
+* DividedBy: [number]()
 
+`returns:`
+* [{ }]()
 
-### SplitDescendantsToGroups(Parent:[Instance](), DividedBy:[number]())
-returns [{ }]()
 
->
 
 
+### `GetTableNum(Table)`
+`Parameters:`
+* Table: [{ }]()
 
+`returns:`
+* [number]()
 
-### SplitChildrenToGroups(Parent:[Instance](), DividedBy:[number]())
-returns [{ }]()
 
->
 
 
+### `CheckIfOdd(Num)`
+`Parameters:`
+* Num: [number]()
 
+`returns:`
+* [boolean]()
 
-### GetTableNum(Table:[{ }]())
-returns [number]()
 
->
 
+### `____(___)`
+`Parameters:`
+* ___: []()
 
-
-
-### CheckIfOdd(Num:[number]())
-returns [boolean]()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
+`returns:`
+* []()
