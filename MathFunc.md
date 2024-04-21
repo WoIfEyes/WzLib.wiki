@@ -96,10 +96,10 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 ###
 ### `OppNum(Num)`
 `Parameters:`
-* Num: [number]()
+* Num: [number](https://create.roblox.com/docs/luau/numbers)
 
 `returns:`
-* [number]()
+* [number](https://create.roblox.com/docs/luau/numbers)
 ###
 ###
 
@@ -108,11 +108,11 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 ###
 ### `SplitDescendantsToGroups(Parent, DividedBy)`
 `Parameters:`
-* Parent: [Instance]()
-* DividedBy: [number]()
+* Parent: [Instance](https://create.roblox.com/docs/reference/engine/classes/Instance)
+* DividedBy: [number](https://create.roblox.com/docs/luau/numbers)
 
 `returns:`
-* [{ }]()
+* [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 ###
 ###
 
@@ -121,11 +121,11 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 ###
 ### `SplitChildrenToGroups(Parent, DividedBy)`
 `Parameters:`
-* Parent: [Instance]()
-* DividedBy: [number]()
+* Parent: [Instance](https://create.roblox.com/docs/reference/engine/classes/Instance)
+* DividedBy: [number](https://create.roblox.com/docs/luau/numbers)
 
 `returns:`
-* [{ }]()
+* [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 ###
 ###
 
@@ -134,10 +134,10 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 ###
 ### `GetTableNum(Table)`
 `Parameters:`
-* Table: [{ }]()
+* Table: [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 
 `returns:`
-* [number]()
+* [number](https://create.roblox.com/docs/luau/numbers)
 ###
 ###
 
@@ -146,10 +146,10 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 ###
 ### `CheckIfOdd(Num)`
 `Parameters:`
-* Num: [number]()
+* Num: [number](https://create.roblox.com/docs/luau/numbers)
 
 `returns:`
-* [boolean]()
+* [boolean](https://create.roblox.com/docs/luau/booleans)
 ###
 ###
 
