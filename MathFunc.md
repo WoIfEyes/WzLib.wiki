@@ -160,6 +160,8 @@ WzLib.MathFunc.SplitChildrenToGroups(game.Workspace, 6) -- Returns an array with
 
 ###
 ### `GetTableNum(Table)`
+This function is used to get the amount of items in a [dictionary](https://create.roblox.com/docs/luau/tables#dictionaries) since #YourTableValue or [table.getn()](https://create.roblox.com/docs/reference/engine/libraries/table#getn) return 0.
+
 `Parameters:`
 * Table: [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 
