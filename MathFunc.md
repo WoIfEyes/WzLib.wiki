@@ -180,6 +180,10 @@ WzLib.MathFunc.GetTableNum({true, 12, 3, game.Workspace, "text"}) -- Returns 5
 
 `returns:`
 * [boolean](https://create.roblox.com/docs/luau/booleans)
+```lua
+WzLib.MathFunc.CheckIfOdd(3) -- Returns true
+WzLib.MathFunc.CheckIfOdd(6) -- Returns false
+```
 ###
 ###
 
