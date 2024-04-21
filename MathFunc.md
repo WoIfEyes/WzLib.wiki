@@ -5,17 +5,17 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 ```
 
 # Functions
-* [Flip(SuccessChance)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#flipsuccesschance)
-* [TableMin(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#tablemin)
-* [TableMax(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#tablemax)
-* [Average(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#average)
-* [ToPercent(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#topercent)
-* [SecToMinute(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#sectominute)
-* [OppNum(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#oppnum)
-* [SplitDescendantsToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#splitdescendantstogroups)
-* [SplitChildrenToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#splitchildrentogroups)
-* [GetTableNum(Table)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#gettablenum)
-* [CheckIfOdd(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#checkifodd)
+* [Flip(SuccessChance)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#flipsuccesschance)
+* [TableMin(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#tablemin)
+* [TableMax(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#tablemax)
+* [Average(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#average)
+* [ToPercent(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#topercent)
+* [SecToMinute(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#sectominute)
+* [OppNum(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#oppnum)
+* [SplitDescendantsToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#splitdescendantstogroups)
+* [SplitChildrenToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#splitchildrentogroups)
+* [GetTableNum(Table)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#gettablenum)
+* [CheckIfOdd(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#checkifodd)
 
 
 ### `Flip(SuccessChance)`
