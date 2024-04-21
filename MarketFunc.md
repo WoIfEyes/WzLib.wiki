@@ -3,70 +3,112 @@
 
 # Functions
 
+###
+### `PromptGamePass(plr, GamePassID)`
+`Parameters:`
+* plr: [Player]()
+* GamePassID: [number]()
+
+`returns:`
+* [boolean]()
+```lua
+local plr = game:GetService("Players").localPlayer
+WzLib.MarketFunc.PromptGamePass()
+```
+###
+###
 
 
 
-### PromptGamePass(plr:[Player](https://create.roblox.com/docs/reference/engine/classes/Player), GamePassID:[number](https://create.roblox.com/docs/luau/numbers))
-returns [boolean](https://create.roblox.com/docs/luau/booleans)
-
->
-
-
-
-
-### PromptProduct(plr:[Player](https://create.roblox.com/docs/reference/engine/classes/Player), ProductID:[number](https://create.roblox.com/docs/luau/numbers))
-returns [boolean](https://create.roblox.com/docs/luau/booleans)
-
->
+###
+### `PromptProduct(plr, ProductID)`
+`Parameters:`
+* plr: [Player]()
+* ProductID: [number]()
 
 
-
-
-### PromptAsset(plr:[Player](https://create.roblox.com/docs/reference/engine/classes/Player), AssetID:[number](https://create.roblox.com/docs/luau/numbers))
-returns [boolean](https://create.roblox.com/docs/luau/booleans)
-
->
+`returns:`
+* [boolean]()
+```lua
+WzLib.MarketFunc.PromptProduct()
+```
+###
+###
 
 
 
+###
+### `PromptAsset(plr, AssetID)`
+`Parameters:`
+* plr: [Player]()
+* AssetID: [AssetID]()
 
-### PromptBundle(plr:[Player](https://create.roblox.com/docs/reference/engine/classes/Player), BundleID:[number](https://create.roblox.com/docs/luau/numbers))
-returns [boolean](https://create.roblox.com/docs/luau/booleans)
-
->
-
-
-
-
-### PromptPremium(plr:[Player](https://create.roblox.com/docs/reference/engine/classes/Player))
-returns [boolean](https://create.roblox.com/docs/luau/booleans)
-
->
-
-
-
-
-### HasGamePass(plr:[Player](https://create.roblox.com/docs/reference/engine/classes/Player), GamePassID:[number](https://create.roblox.com/docs/luau/numbers))
-returns [boolean](https://create.roblox.com/docs/luau/booleans)
-
->
+`returns:`
+* [boolean]()
+```lua
+WzLib.MarketFunc.PromptAsset()
+```
+###
+###
 
 
 
+###
+### `PromptBundle(plr, BundleID)`
+`Parameters:`
+* plr: [Player]()
+* BundleID: [number]()
 
-### GetProductInfo(AssetID:[number](https://create.roblox.com/docs/luau/numbers))
-returns [{ }](https://create.roblox.com/docs/luau/tables#dictionaries)
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
+`returns:`
+* [boolean]()
+```lua
+WzLib.MarketFunc.PromptBundle()
+```
+###
+###
 
 
+
+###
+### `PromptPremium(plr)`
+`Parameters:`
+* plr: [Player]()
+
+`returns:`
+* [boolean]()
+```lua
+WzLib.MarketFunc.PromptPremium()
+```
+###
+###
+
+
+
+###
+### `HasGamePass(plr, GamePassID)`
+`Parameters:`
+* plr: [Player]()
+* GamePassID: [number]()
+
+`returns:`
+* [boolean]()
+```lua
+WzLib.MarketFunc.HasGamePass()
+```
+###
+###
+
+
+
+###
+### `GetProductInfo(AssetID)`
+`Parameters:`
+* AssetID: [number]()
+
+`returns:`
+* [{ }]()
+```lua
+WzLib.MarketFunc.GetProductInfo()
+```
+###
+###
