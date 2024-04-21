@@ -1,18 +1,21 @@
 # About
 This library provides math functions that Roblox itself doesn't provide or simplifies large chuncks of code that involve numbers or division.
+```lua
+local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib"))
+```
 
 # Functions
-* [Flip(SuccessChance)]()
-* [TableMin(Numbers)]()
-* [TableMax(Numbers)]()
-* [Average(Numbers)]()
-* [ToPercent(Num)]()
-* [SecToMinute(Num)]()
-* [OppNum(Num)]()
-* [SplitDescendantsToGroups(Parent, DividedBy)]()
-* [SplitChildrenToGroups(Parent, DividedBy)]()
-* [GetTableNum(Table)]()
-* [CheckIfOdd(Num)]()
+* [Flip(SuccessChance)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#flipsuccesschance)
+* [TableMin(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#tablemin)
+* [TableMax(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#tablemax)
+* [Average(Numbers)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#average)
+* [ToPercent(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#topercent)
+* [SecToMinute(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#sectominute)
+* [OppNum(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#oppnum)
+* [SplitDescendantsToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#splitdescendantstogroups)
+* [SplitChildrenToGroups(Parent, DividedBy)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#splitchildrentogroups)
+* [GetTableNum(Table)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#gettablenum)
+* [CheckIfOdd(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/_edit#checkifodd)
 
 
 ### `Flip(SuccessChance)`
