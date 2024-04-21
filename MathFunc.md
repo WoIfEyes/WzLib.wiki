@@ -58,96 +58,40 @@ returns [number](https://create.roblox.com/docs/luau/numbers)
 
 
 
-### ____(___:[]())
-returns []()
+### OppNum(Num:[number]())
+returns [number]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### SplitDescendantsToGroups(Parent:[Instance](), DividedBy:[number]())
+returns [{ }]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### SplitChildrenToGroups(Parent:[Instance](), DividedBy:[number]())
+returns [{ }]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### GetTableNum(Table:[{ }]())
+returns [number]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
+### CheckIfOdd(Num:[number]())
+returns [boolean]()
 
 >
 
