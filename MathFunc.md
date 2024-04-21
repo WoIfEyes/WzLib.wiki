@@ -28,6 +28,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [boolean](https://create.roblox.com/docs/luau/booleans)
+```lua
+WzLib.MathFunc.Flip(.5)
+```
 ###
 ###
 
@@ -40,6 +43,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+```lua
+WzLib.MathFunc.TableMin({5, 6, 12, 60, 5, 2}) -- Returns 2
+```
 ###
 ###
 
@@ -52,6 +58,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+```lua
+WzLib.MathFunc.TableMin({5, 6, 12, 60, 5, 2}) -- Returns 60
+```
 ###
 ###
 
@@ -64,6 +73,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+```lua
+WzLib.MathFunc.Average({12, 6, 1, 4, 15, 10}) -- Returns 8
+```
 ###
 ###
 
@@ -76,6 +88,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [string](https://create.roblox.com/docs/luau/strings)
+```lua
+WzLib.MathFunc.ToPercent(.65) -- Returns 65%
+```
 ###
 ###
 
@@ -88,6 +103,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+```lua
+WzLib.MathFunc.SecToMinute(120) -- Returns 2
+```
 ###
 ###
 
@@ -100,6 +118,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+```lua
+WzLib.MathFunc.OppNum(-146) -- Returns 146
+```
 ###
 ###
 
@@ -113,6 +134,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [{ }](https://create.roblox.com/docs/luau/tables#arrays)
+```lua
+WzLib.MathFunc.SplitDescendantsToGroups(game.Workspace, 4) -- Returns an array with multiple arrays containing instances
+```
 ###
 ###
 
@@ -126,6 +150,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [{ }](https://create.roblox.com/docs/luau/tables#arrays)
+```lua
+WzLib.MathFunc.SplitChildrenToGroups(game.Workspace, 6) -- Returns an array with multiple arrays containing instances
+```
 ###
 ###
 
@@ -138,6 +165,9 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+```lua
+WzLib.MathFunc.GetTableNum({true, 12, 3, game.Workspace, "text"}) -- Returns 5
+```
 ###
 ###
 
