@@ -1,6 +1,8 @@
 # About
 This library provides math functions that Roblox itself doesn't provide or simplifies large chuncks of code that involve numbers or division.
+
 ```lua
+-- Require library
 local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib"))
 ```
 
@@ -18,73 +20,92 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 * [CheckIfOdd(Num)](https://github.com/WoIfEyes/WzLib/wiki/MathFunc/#checkifoddNum)
 
 
+
+###
 ### `Flip(SuccessChance)`
 `Parameters:`
 * SuccessChance: [number](https://create.roblox.com/docs/luau/numbers)
 
 `returns:`
 * [boolean](https://create.roblox.com/docs/luau/booleans)
+###
+###
 
 
 
-
-
+###
 ### `TableMin(Numbers)`
 `Parameters:`
 * Numbers: [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+###
+###
 
 
 
-
+###
 ### `TableMax(Numbers)`
 `Parameters:`
 * Numbers: [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+###
+###
 
 
 
-
+###
 ### `Average(Numbers)`
 `Parameters:`
 * Numbers: [{ }](https://create.roblox.com/docs/luau/tables#arrays)
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+###
+###
 
 
 
-
+###
 ### `ToPercent(Num)`
 `Parameters:`
 * Num: [number](https://create.roblox.com/docs/luau/numbers)
 
 `returns:`
 * [string](https://create.roblox.com/docs/luau/strings)
+###
+###
 
 
+
+###
 ### `SecToMinute(Num)`
 `Parameters:`
 * Num: [number](https://create.roblox.com/docs/luau/numbers)
 
 `returns:`
 * [number](https://create.roblox.com/docs/luau/numbers)
+###
+###
 
 
 
+###
 ### `OppNum(Num)`
 `Parameters:`
 * Num: [number]()
 
 `returns:`
 * [number]()
+###
+###
 
 
 
+###
 ### `SplitDescendantsToGroups(Parent, DividedBy)`
 `Parameters:`
 * Parent: [Instance]()
@@ -92,8 +113,12 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [{ }]()
+###
+###
 
 
+
+###
 ### `SplitChildrenToGroups(Parent, DividedBy)`
 `Parameters:`
 * Parent: [Instance]()
@@ -101,32 +126,41 @@ local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib")
 
 `returns:`
 * [{ }]()
+###
+###
 
 
 
-
+###
 ### `GetTableNum(Table)`
 `Parameters:`
 * Table: [{ }]()
 
 `returns:`
 * [number]()
+###
+###
 
 
 
-
+###
 ### `CheckIfOdd(Num)`
 `Parameters:`
 * Num: [number]()
 
 `returns:`
 * [boolean]()
+###
+###
 
 
 
+###
 ### `____(___)`
 `Parameters:`
 * ___: []()
 
 `returns:`
 * []()
+###
+###
