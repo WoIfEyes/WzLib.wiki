@@ -6,200 +6,112 @@
 
 
 
-### ____(___:[]())
-returns []()
+### CameraShake(Length:[number](), Intensity:[number](), plr:[Player](), Yield:[boolean]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### Fov(Amount:[number](), Smooth:[boolean](), Length:[number](), Yield:[boolean]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### RemoveTool(TName:[string](), plr:[Player]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### GetGraphicQuality()
+returns [number]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### SetStat(plr:[Player](), Name:[](string), Value:[any]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### AddStat(plr:[Player](), Name:[string](), Value:[any]())
+returns [nil]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### GetStat(plr:[Player](), Name:[string]())
+returns [any]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### RemoveStat(plr:[Player](), Name:[string]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### AwardBadge(plr:[Player](), BadgeID:[number]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### SystemMessage(Message:[string](), TextColor:[Color3]())
+returns [nil]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### PolicyInfo(plr:[Player]())
+returns [{ dic }]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### IsInGroup(plr:[Player](), ID:[number]())
+returns [boolean]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
+### GetPlrInfo(plr:[Player]())
+returns [{Dic}]()
 
 >
 
 
 
 
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
-
->
-
-
-
-
-### ____(___:[]())
-returns []()
+### FlagExploiter(plr:[Player](), Enabled:[boolean]())
+returns [boolean]()
 
 >
 
