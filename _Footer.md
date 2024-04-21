@@ -1,1 +1,1 @@
-`Wiki made by WoIfEyes :D`
+Wiki made by WoIfEyes :D
