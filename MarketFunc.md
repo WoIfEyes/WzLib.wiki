@@ -1,7 +1,16 @@
 # About
+This library provides math functions that Roblox itself doesn't provide or simplifies large chuncks of code that involve numbers or division.
 
+```lua
+-- Require library
+local WzLib = require(game:GetService("ReplicatedStorage"):WaitForChild("WzLib"))
+```
 
 # Functions
+* 
+* 
+
+
 
 ###
 ### `PromptGamePass(plr, GamePassID)`
